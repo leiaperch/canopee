@@ -1,0 +1,23 @@
+plugins { id 'com.android.application' }
+
+// Clé personnelle (facultative) : android/cle.properties, jamais versionné. Voir le README.
+def cle = new Properties()
+def fichierCle = rootProject.file('cle.properties')
+if (fichierCle.exists()) fichierCle.withInputStream { cle.load(it) }
+
+android {
+    namespace 'fr.canopee.zoo'
+    compileSdk 35
+    defaultConfig { applicationId 'fr.canopee.zoo'; minSdk 26; targetSdk 35; versionCode 1; versionName '1.0' }
+    signingConfigs {
+        perso { if (fichierCle.exists()) { storeFile rootProject.file(cle.fichier); storePassword cle.motdepasse; keyAlias cle.alias; keyPassword cle.motdepasse } }
+    }
+    // Sans clé personnelle : signature d'essai, refusée par le Play Store.
+    buildTypes { release { signingConfig fichierCle.exists() ? signingConfigs.perso : signingConfigs.debug; minifyEnabled false } }
+    // Le jeu compilé par Vite est embarqué tel quel
+    sourceSets { main { assets.srcDirs = ['../../game/dist'] } }
+    androidResources { noCompress += ['webp', 'glb'] }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { abortOnError false; checkReleaseBuilds false }
+}
+dependencies { implementation 'androidx.webkit:webkit:1.12.1' }

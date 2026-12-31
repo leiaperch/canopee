@@ -1,0 +1,155 @@
+{
+"lion": {
+"src": "lionA",
+"H": 1.2
+},
+"lioness": {
+"src": "lioness",
+"H": 1.1
+},
+"tiger": {
+"src": "tigerA",
+"H": 1.1,
+"rot": 0
+},
+"elephant": {
+"src": "elephB",
+"H": 2.7,
+"drop": [
+"Sphere_0"
+]
+},
+"giraffe": {
+"src": "girA",
+"H": 5.0,
+"drop": [
+"Circle"
+],
+"flip": 1
+},
+"zebra": {
+"src": "zebB",
+"H": 1.5,
+"mirror": -1,
+"cut": 0.04
+},
+"rhino": {
+"src": "rhinoA",
+"H": 1.8,
+"flip": 1
+},
+"hippo": {
+"src": "hippoA",
+"H": 1.5
+},
+"gorilla": {
+"src": "gorA",
+"H": 1.45
+},
+"penguin": {
+"src": "pengC",
+"H": 1.1,
+"yaw": 90
+},
+"flamingo": {
+"src": "flam",
+"H": 1.4
+},
+"alligator": {
+"src": "crocA",
+"L": 3.8,
+"flip": 1
+},
+"tortoise": {
+"src": "tortB",
+"H": 0.65
+},
+"jaguar": {
+"src": "jaguar",
+"H": 0.8
+},
+"lemur": {
+"src": "lemur",
+"H": 0.95
+},
+"meerkat": {
+"src": "meerA",
+"H": 0.32,
+"flip": 1
+},
+"meerkat2": {
+"src": "meerB",
+"H": 0.3,
+"drop": [
+"Ground"
+]
+},
+"panda": {
+"src": "pandaA",
+"H": 0.95
+},
+"redpanda": {
+"src": "redpA",
+"H": 0.38,
+"flip": 1,
+"dz": -0.02
+},
+"peacock": {
+"src": "peacock",
+"H": 0.95,
+"flip": 1,
+"dz": -0.24
+},
+"fox": {
+"src": "foxA",
+"H": 0.55,
+"keep": [
+"Skin",
+"Eyeballs"
+],
+"flip": 1
+},
+"macaw": {
+"src": "macaw",
+"H": 0.4,
+"yaw": -90
+},
+"tapir": {
+"src": "tapir",
+"H": 0.9
+},
+"capybara": {
+"src": "capy",
+"H": 0.6,
+"keepfur": 0.2
+},
+"macaque": {
+"src": "monk",
+"H": 0.62
+},
+"polarbear": {
+"src": "polar",
+"H": 1.4,
+"flip": 1
+},
+"camel": {
+"src": "Camel_OneHump_01/Export/Camel_OneHump_01.fbx",
+"H": 2.1
+},
+"bactrian": {
+"src": "Camel_TwoHump_01/Export/Camel_TwoHump_01.fbx",
+"H": 2.1
+},
+"deer": {
+"src": "Deer_Roe_Tabby_01/Export/Deer_Roe_Tabby_01.fbx",
+"H": 1.0
+},
+"goat": {
+"src": "Goat_Brown_01/Export/Goat_Brown_01.fbx",
+"H": 0.8
+},
+"donkey": {
+"src": "Donkey_Grey_01/Export/Donkey_Grey_01.fbx",
+"H": 1.3
+}
+}

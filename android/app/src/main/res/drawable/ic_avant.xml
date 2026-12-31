@@ -1,0 +1,6 @@
+<!-- Une empreinte dont le coussinet est la couronne d'un arbre -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#E2AB43" android:pathData="M51,62H57L58.5,82H49.5Z" />
+    <path android:fillColor="#F5EEDD" android:pathData="M54,47C63,47 72,55 72,63C72,69 67,71 62,70C59,69.4 57,69 54,69C51,69 49,69.4 46,70C41,71 36,69 36,63C36,55 45,47 54,47Z" />
+    <path android:fillColor="#F5EEDD" android:pathData="M30.5,46a5.2,7 -18 1,0 10.4,-1.6a5.2,7 -18 1,0 -10.4,1.6ZM42.2,34.5a5.4,7.6 -6 1,0 10.8,-0.8a5.4,7.6 -6 1,0 -10.8,0.8ZM55,33.7a5.4,7.6 6 1,0 10.8,0.8a5.4,7.6 6 1,0 -10.8,-0.8ZM67.1,44.4a5.2,7 18 1,0 10.4,1.6a5.2,7 18 1,0 -10.4,-1.6Z" />
+</vector>

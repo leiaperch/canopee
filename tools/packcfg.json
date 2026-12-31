@@ -1,0 +1,1 @@
+{"rhino": {"erode": 3}, "tortoise": {"rough": 0.75, "nscale": 0.6}, "lion": {"vcol": true, "rough": 0.85}, "peacock": {"rough": 0.6, "double": true, "cs": 1024}, "alligator": {"rough": 0.55}, "hippo": {"rough": 0.5, "gain": [0.85, 0.82, 0.82], "sat": 0.65}, "macaw": {"rough": 0.65}, "meerkat": {"gain": [0.8, 0.74, 0.66]}, "penguin": {"rough": 0.6}}

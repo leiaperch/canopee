@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#16271e"><title>Canopée</title>
+<link rel="preload" as="image" href="./assets/loading.webp"><link rel="preload" as="font" type="font/ttf" crossorigin href="./fonts/Fraunces_600SemiBold.ttf">
+<style>
+body{margin:0;background:#16271e}
+.load{position:fixed;inset:0;z-index:9;background:#16271e url(./assets/loading.webp) center/cover;transition:opacity .6s;color:#f5eedd;font:500 14px/1.4 Figtree,system-ui,sans-serif}
+.load::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0d1a12f2 0%,#0d1a12b0 26%,#0d1a1200 62%)}
+.lin{position:absolute;left:calc(34px + env(safe-area-inset-left,0px));right:calc(34px + env(safe-area-inset-right,0px));bottom:calc(26px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:14px 40px;align-items:end}
+.lin h1{font:600 60px/1 Fraunces,Georgia,serif;letter-spacing:-.02em;margin:0}.lin #lt{margin:8px 0 0;color:#dfe3d3;font-size:14px}
+.lfa{display:flex;gap:12px;align-items:center;min-height:64px}.lfa img{width:84px;height:63px;object-fit:contain;flex:none}.lfa p{margin:0;font-size:13px;color:#dfe3d3}.lfa b{display:block;font-size:14px;color:#f5eedd}
+.lbar{grid-column:1/-1;height:4px;border-radius:2px;background:#ffffff2e;overflow:hidden}.lbar i{display:block;height:100%;border-radius:2px;background:#e2ab43;transform:scaleX(.03);transform-origin:0 0;transition:transform .5s ease-out}
+@media (orientation:portrait){.lin{grid-template-columns:1fr}}
+</style></head>
+<body><canvas id="c"></canvas><div id="ui"></div><div class="load" id="load"><div class="lin"><div><h1>Canopée</h1><p id="lt" role="status">Ouverture des portes</p></div><div class="lfa"><img id="li" alt=""><p id="lf"></p></div><div class="lbar"><i id="lb"></i></div></div></div><script type="module" src="./src/main.js"></script></body></html>
