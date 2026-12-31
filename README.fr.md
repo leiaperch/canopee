@@ -1,9 +1,10 @@
-<p align="center"><img src="docs/images/banner.jpg" alt="Canopée : des éléphants autour de leur bassin, dans la lumière du soir" width="100%"></p>
+<p align="center"><a href="https://leiaperch.github.io/canopee/"><img src="docs/images/banner.jpg" alt="Canopée : des éléphants autour de leur bassin, dans la lumière du soir" width="100%"></a></p>
 
 <h1 align="center">Canopée</h1>
 
 <p align="center">Construisez un zoo où les animaux vont bien, et où les comptes tiennent.<br>
-Un jeu de gestion de zoo en 3D pour Android, fait avec three.js. <a href="README.md">Read in English</a></p>
+Un jeu de gestion de zoo en 3D pour Android, fait avec three.js.<br>
+<a href="https://leiaperch.github.io/canopee/">Jouer dans le navigateur</a> · <a href="README.md">Read in English</a></p>
 
 Vous commencez avec quelques parcelles, un budget et aucun animal. Vous tracez des allées, clôturez un enclos, embauchez un soigneur et accueillez vos premières espèces. Une journée à l'écran vaut une semaine d'exploitation.
 

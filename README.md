@@ -1,9 +1,10 @@
-<p align="center"><img src="docs/images/banner.jpg" alt="Canopée: elephants around their pond in the evening light" width="100%"></p>
+<p align="center"><a href="https://leiaperch.github.io/canopee/"><img src="docs/images/banner.jpg" alt="Canopée: elephants around their pond in the evening light" width="100%"></a></p>
 
 <h1 align="center">Canopée</h1>
 
 <p align="center">Build a zoo where the animals are well and the accounts hold.<br>
-A 3D zoo management game for Android, made with three.js. <a href="README.fr.md">Lire en français</a></p>
+A 3D zoo management game for Android, made with three.js.<br>
+<a href="https://leiaperch.github.io/canopee/">Play in the browser</a> · <a href="README.fr.md">Lire en français</a></p>
 
 You start with a few plots, a budget and no animals. You lay paths, fence an enclosure, hire a keeper and welcome your first species. One day on screen counts as a week of running the park.
 
